@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimalist Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #fdfdfd;
+            --text-color: #1a1a1a;
+            --accent-color: #333;
+            --secondary-color: #777;
+            --spacing-unit: 2rem;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: var(--spacing-unit);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        header {
+            max-width: 1000px;
+            margin: 0 auto 4rem auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        h1 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--secondary-color);
+            font-size: 0.9rem;
+            margin-right: 1.5rem;
+            transition: color 0.2s ease;
+        }
+
+        nav a:hover {
+            color: var(--text-color);
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .hero {
+            margin-bottom: 6rem;
+        }
+
+        .hero h2 {
+            font-size: 3.5rem;
+            font-weight: 400;
+            line-height: 1.1;
+            max-width: 700px;
+            margin-bottom: 2rem;
+            letter-spacing: -0.03em;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--secondary-color);
+            max-width: 500px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-bottom: 6rem;
+        }
+
+        .grid-item {
+            aspect-ratio: 4 / 5;
+            background-color: #f0f0f0;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.3s ease;
+        }
+
+        .grid-item:hover {
+            opacity: 0.9;
+        }
+
+        .grid-item span {
+            color: #999;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        footer {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding-top: 4rem;
+            border-top: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            color: var(--secondary-color);
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h2 {
+                font-size: 2.5rem;
+            }
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>סטודיו נקי</h1>
+        <nav>
+            <a href="#">עבודות</a>
+            <a href="#">אודות</a>
+            <a href="#">צור קשר</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>עיצוב מינימליסטי. תוצאות מקסימליות.</h2>
+            <p>אנחנו יוצרים חוויות דיגיטליות נקיות, מדויקות וחדות. פחות זה יותר.</p>
+        </section>
+
+        <section class="grid">
+            <div class="grid-item"><span>פרויקט 01</span></div>
+            <div class="grid-item"><span>פרויקט 02</span></div>
+            <div class="grid-item"><span>פרויקט 03</span></div>
+            <div class="grid-item"><span>פרויקט 04</span></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 סטודיו נקי</p>
+        <p>מעוצב בפשטות.</p>
+    </footer>
+</body>
+</html>
